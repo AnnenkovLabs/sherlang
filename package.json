@@ -1,0 +1,44 @@
+{
+  "name": "sherlang",
+  "version": "1.0.0",
+  "description": "Deduces the interface language your visitor actually wants — from browser languages, keyboard layouts, timezone, IP mirrors and VPN tells. Probabilities, not guesses.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "unpkg": "./dist/sherlang.iife.js",
+  "jsdelivr": "./dist/sherlang.iife.js",
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "default": "./src/index.js" },
+    "./react": { "types": "./types/react.d.ts", "default": "./src/react/index.js" },
+    "./server": { "types": "./types/server.d.ts", "default": "./src/server/index.js" },
+    "./providers": { "types": "./types/index.d.ts", "default": "./src/providers/registry.js" },
+    "./iife": "./dist/sherlang.iife.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "types", "dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.mjs",
+    "size": "node scripts/size.mjs",
+    "demo": "vite demo",
+    "demo:build": "vite build demo --outDir ../site --emptyOutDir",
+    "timezones": "python3 scripts/gen-timezones.py"
+  },
+  "peerDependencies": { "react": ">=17" },
+  "peerDependenciesMeta": { "react": { "optional": true } },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "vite": "^6.0.0"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["i18n", "language-detection", "locale", "geoip", "vpn-detection", "datacenter-detection", "keyboard-layout", "accept-language", "react", "l10n", "bayesian"],
+  "repository": { "type": "git", "url": "git+https://github.com/AnnenkovLabs/sherlang.git" },
+  "homepage": "https://annenkovlabs.github.io/sherlang/",
+  "bugs": "https://github.com/AnnenkovLabs/sherlang/issues",
+  "author": "Oleksandr Annenkov (https://annenkov.me)",
+  "license": "MIT"
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8" />
+<title>Sherlang · vanilla</title>
+<script src="https://cdn.jsdelivr.net/gh/AnnenkovLabs/sherlang/dist/sherlang.iife.js"></script>
+<script>
+  // Detect, then ask only when unsure. The chooser speaks the most likely language.
+  Sherlang.detect({ supported: ['en', 'uk', 'pl', 'ru'], ip: true }).then((r) => {
+    document.documentElement.lang = r.language;
+    if (r.ask) {
+      Sherlang.showPrompt(r, {
+        onChoose: (lang, { remember }) => {
+          if (remember) Sherlang.rememberChoice(lang);
+          location.search = '?lang=' + lang;
+        },
+      });
+    }
+  });
+</script>
+</html>

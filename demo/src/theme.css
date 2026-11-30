@@ -1,0 +1,25 @@
+/* Design tokens for the lab. The ClickUp artifact ships the same file. */
+:root {
+  --color-primary: oklch(0.47 0.19 292); /* stamp violet: the verdict ink */
+  --color-on-stamp: oklch(0.985 0.01 292); /* text on violet */
+  --color-background: oklch(0.968 0.014 168); /* mint security paper */
+  --color-foreground: oklch(0.25 0.035 282); /* passport ink */
+  --color-paper: oklch(0.992 0.006 168); /* page stock */
+  --color-cover: oklch(0.31 0.1 292); /* the cover around the pages */
+  --color-alert: oklch(0.57 0.2 27); /* customs red: VPN, mismatch */
+  --color-place: oklch(0.5 0.085 205); /* where the person is right now */
+  --color-guilloche: oklch(0.9 0.035 168); /* security print */
+  --color-ink-soft: oklch(0.47 0.03 282); /* secondary ink */
+  --font-display: "Montserrat", "Segoe UI", sans-serif;
+  --font-sans: "Bitter", Georgia, serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+  --radius: 10px;
+  --default-transition-duration: 240ms;
+  --default-transition-timing-function: cubic-bezier(0.32, 0.72, 0, 1);
+  color-scheme: light;
+}
+html,
+body {
+  margin: 0;
+  background: var(--color-background);
+}
