@@ -1,71 +1,67 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/wordmark.ru-dark.svg">
-    <img alt="sherlang · паспортный контроль языка" src="assets/readme/wordmark.ru-light.svg" width="470">
-  </picture>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-ru-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-ru-light.svg">
+  <img src="assets/readme/hero-ru-dark.svg" alt="Sherlang — Каждый гость видит язык, на котором реально читает — даже за границей и через VPN." width="840">
+</picture>
+
+<p><a href="README.md">English</a> · <strong>Русский</strong></p>
+
+<p>
+  <a href="https://annenkovlabs.github.io/sherlang/"><img src="https://img.shields.io/badge/%D0%BB%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C-6239ba?style=flat-square" alt="Живая лаборатория: открыть"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%D1%80%D0%B5%D0%BB%D0%B8%D0%B7-v1.0.0-8b5cf6?style=flat-square" alt="Релиз: v1.0.0"></a>
+  <img src="https://img.shields.io/badge/%D1%82%D0%B5%D1%81%D1%82%D1%8B-38%20%D0%B7%D0%B5%D0%BB%D1%91%D0%BD%D1%8B%D1%85-4fd1a5?style=flat-square" alt="Тесты: 38 зелёных">
+  <img src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%81-58%20%D0%9A%D0%91%20%C2%B7%200%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%BE%D0%B2-24242b?style=flat-square" alt="Вес: 58 КБ gzip, 0 зависимостей">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-MIT-6c7382?style=flat-square" alt="Лицензия MIT"></a>
 </p>
 
-<p align="center"><i>Каждый посетитель видит язык, на котором он на самом деле читает. Даже за границей. Даже через VPN.</i></p>
-
-<p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
-
-<p align="center">
-  <a href="https://annenkovlabs.github.io/sherlang/"><img alt="живая лаборатория" src="https://img.shields.io/badge/лаборатория-открыть-6239ba"></a>
-  <img alt="версия 1.0.0" src="https://img.shields.io/badge/версия-1.0.0-30363d">
-  <img alt="тесты: 38 зелёных" src="https://img.shields.io/badge/тесты-38%20зелёных-238636">
-  <img alt="зависимостей: 0" src="https://img.shields.io/badge/зависимостей-0-30363d">
-  <img alt="58 КБ gzip со всеми данными" src="https://img.shields.io/badge/gzip-58%20КБ%20с%20данными-30363d">
-  <a href="LICENSE"><img alt="лицензия MIT" src="https://img.shields.io/badge/лицензия-MIT-6e6a85"></a>
-</p>
-
-<p align="center">
-  <b>GeoIP показывает украинцу в Варшаве польскую страницу, а россиянину через американский VPN английскую.</b><br>
-  Sherlang читает человека: языки браузера, раскладки, часы, 25 IP-зеркал, реальные цифры диаспор и то, кто чей язык понимает. Уверен, значит переключает сам. Не уверен, значит спрашивает, причём на языке человека.
-</p>
+<p><strong>Обычный GeoIP показывает украинцу в Варшаве польский сайт, а человеку через американский VPN — английский.</strong><br>
+Sherlang смотрит на самого человека: языки браузера, установленные раскладки, характерные набранные буквы, часы устройства, реальные диаспоры и 25 IP-зеркал. Уверен — переключает молча. Сомневается — вежливо спрашивает на языке гостя.</p>
 
 <br>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero.ru-dark.svg">
-    <img alt="148 языков, 250 стран, 1 515 диаспор, 25 IP-зеркал, 0 зависимостей. Асимметрия знаний, диаспоры, VPN, раскладки, вопрос вместо догадки." src="assets/readme/hero.ru-light.svg" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/glance-ru-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/glance-ru-light.svg">
+  <img src="assets/readme/glance-ru-dark.svg" alt="Sherlang с первого взгляда: 148 языков, 1 515 диаспор в 250 странах, 25 IP-зеркал, 58 КБ gzip без зависимостей. Асимметрия языков, диаспоры вместо границ, работа сквозь VPN/релеи/Starlink/Tor, говорящие раскладки и вежливый вопрос вместо угадывания." width="840">
+</picture>
+
+</div>
 
 <details>
-<summary>Текстовая версия баннера (для скринридеров и агентов)</summary>
+<summary>Текстовая версия шапки и главных цифр (для скринридеров и агентов)</summary>
 
-- **Цифры:** `148` языков с самоназваниями и заменами · `250` стран с реальной смесью языков · `1 515` диаспор · `25` IP-зеркал с кворумом и подстраховкой · `0` зависимостей, 58 КБ gzip вместе с данными.
-- **Асимметрия знаний:** украинцы читают по-русски, россияне по-украински почти нет, поэтому раскладки ru + uk значат украинский.
+- **Главные цифры:** `148` языков с самоназваниями и умными заменами · `1 515` маршрутов диаспор в `250` странах · `25` IP-зеркал с параллельным кворумом и резервированием · `58 КБ` в gzip со всеми данными мира и `0` зависимостей.
+- **Асимметрия языков:** украинцы читают по-русски, а россияне по-украински почти нет — поэтому раскладки `ru + uk` означают украинский, а одна `ru` остаётся русским.
 - **Диаспоры, а не границы:** около миллиона украинцев в Польше, турки в Берлине, бразильцы в Лиссабоне, белорусы в Вильнюсе.
-- **Видит VPN:** датацентры, часы под выход VPN, релеи, Starlink и Tor распознаются как есть.
-- **Раскладки говорят:** установленные раскладки и набранные буквы, сам текст никогда не читается.
-- **Спрашивает, а не гадает:** меньше 80% уверенности, значит попап с двумя языками на самом вероятном из них.
+- **Видит сквозь VPN:** датацентры, подкрученные под выход часы, iCloud Private Relay, шлюзы Starlink, роуминговые SIM и Tor распознаются честно.
+- **Раскладки говорят:** установленные раскладки плюс характерные набранные буквы (`ї`, `ы`, `ą`, `ß`) — сам текст никогда не читается, поля паролей и карт не трогаются.
+- **Спрашивает, не гадает:** ниже 80% уверенности показывает аккуратную карточку на два языка, написанную на самом вероятном из них.
 
 </details>
 
-<br>
-
 | | | |
 | :--- | :--- | :--- |
-| **[До и после](#до-и-после)**<br>Один украинец в Варшаве, два вердикта, настоящий вывод. | **[Три посетителя через VPN](#три-посетителя-через-vpn)**<br>Один датацентр, одни часы, три разных человека. | **[Дела](#дела)**<br>17 путешественников, на которых GeoIP ошибается. |
-| **[Как он думает](#как-он-думает)**<br>Улики, 2 000 подозреваемых, правила, ваш сайт, вердикт. | **[Попап](#попап)**<br>Не уверен, значит спросит на самом вероятном языке. | **[Быстрый старт](#быстрый-старт)**<br>Пять строк в браузере, один тег без бандлера. |
+| **[До и после](#до-и-после)**<br>Один украинец в Варшаве, два разных вердикта — живой вывод движка. | **[Три гостя за часами США](#три-гостя-за-часами-сша)**<br>Один датацентр и одни часы — как одна клавиша переворачивает ответ. | **[20 реальных дел](#живые-дела)**<br>Экспаты, VPN, Starlink, роуминг и боты против обычного GeoIP. |
+| **[Живая лаборатория](#попробуй-вживую-паспортная-лаборатория)**<br>Открой 20 готовых кейсов или проверь свой браузер кнопкой **Use my device**. | **[Как он думает](#как-он-думает)**<br>Пять человеческих правил, которые бьют любую таблицу «IP → язык». | **[Быстрый старт](#быстрый-старт)**<br>Пять строк на JS, один тег `<script>` без сборщика и скиллы для агентов. |
 
 <br>
 
 ## До и после
 
-Одни и те же сигналы в одну и ту же секунду. Обычный GeoIP видит IP Orange Polska, отдаёт польскую страницу и на этом заканчивает думать. Sherlang замечает украинскую раскладку рядом с польской, знает, сколько украинцев живёт в Польше, считает польский языком страны, а не человека, и спрашивает, по-украински:
+Один и тот же человек, одна и та же секунда. Обычный GeoIP видит адрес Orange Polska, ставит штамп **Polski** и на этом заканчивает думать. Sherlang замечает украинскую раскладку рядом с польской, помнит про миллионную украинскую диаспору в Польше, считает польский языком страны, а не родной средой человека — и вежливо спрашивает **по-украински**:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/before-after.ru-dark.svg">
-    <img alt="Обычный GeoIP отвечает Polski. Sherlang отвечает Українська 62% и спрашивает между украинским и польским: раскладки pl + uk, откуда Украина 86%, где сейчас Польша 100%." src="assets/readme/before-after.ru-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/before-after-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/before-after-ru-light.svg">
+    <img src="assets/readme/before-after-ru-dark.svg" alt="Сравнение обычного GeoIP и Sherlang на украинце в Варшаве. GeoIP принудительно открывает Polski. Sherlang выдаёт Українська 62% против Polski 31%, разделяет происхождение (Украина 86%) и текущее место (Польша 100%), и спрашивает по-украински: Оберіть мову." width="840">
   </picture>
 </p>
 
 <details>
-<summary>Точные сигналы и сырой вердикт</summary>
+<summary>Точные входные сигналы и сырой вердикт движка</summary>
 
 ```js
 analyze({
@@ -75,24 +71,25 @@ analyze({
   ip: { country: 'PL', type: 'residential', org: 'Orange Polska S.A.', asn: 5617 },
 }, { supported: ['en', 'uk', 'ru', 'pl', 'de'] });
 
-// language 'uk', confidence 0.62, ask true
-// options   Українська 62% · Polski 31%
-// origin    Украина 86% · Польша 14%        location  Польша 100%
-// reasons   Keyboard: pl, uk → Ukraine ×13 vs Poland
-//           Browser languages pl-PL, pl, uk, en-US, en → Ukraine ×11 vs Poland
-//           Polski is the local language of Poland: readable, rarely the comfort zone
+// language:   'uk', confidence: 0.62, ask: true
+// options:    Українська 62% · Polski 31%
+// origin:     Украина 86% · Польша 14%      location: Польша 100%
+// reasons:    Keyboard: pl, uk → Ukraine ×13 vs Poland
+//             Browser languages pl-PL, pl, uk, en-US, en → Ukraine ×11 vs Poland
+//             Polski is the local language of Poland: readable, rarely the comfort zone
 ```
 
 </details>
 
-### Три посетителя через VPN
+### Три гостя за часами США
 
-Самый трудный посетитель в интернете: IP говорит Нью-Йорк, часы говорят Нью-Йорк, а браузер не сообщает ничего полезного. GeoIP трижды отвечает English. Раскладка единственный свидетель, которого не купишь подпиской на VPN, а знание языков асимметрично, поэтому украинская раскладка переворачивает вердикт, а одна русская нет:
+Самый сложный случай в сети: американский IP, американские часы и пустой или английский браузер. Обычный GeoIP всем троим молча отдаст English. Подписка на VPN умеет подменять IP и часовой пояс, но не умеет спрятать раскладку на клавиатуре. А поскольку знание языков асимметрично, одна клавиша **`Ї`** полностью переворачивает ответ:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/vpn.ru-dark.svg">
-    <img alt="Три посетителя с нью-йоркскими часами. Датацентр M247 и раскладка ru: Русский 86%. Тот же датацентр, ru + uk: Українська 83%. Домашний Comcast, ru + uk: Українська 83%. GeoIP всем троим отвечает English." src="assets/readme/vpn.ru-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/vpn-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/vpn-ru-light.svg">
+    <img src="assets/readme/vpn-ru-dark.svg" alt="Три гостя с IP и часами в США. 01: VPN M247 с раскладками EN+RU даёт Русский 86% АВТО. 02: Тот же VPN с EN+RU+UK переворачивает ответ в Українська 83% АВТО. 03: Домашний Comcast в Чикаго с английским браузером и EN+RU+UK уважает выбор браузера и спрашивает EN 49% против UK 45%." width="840">
   </picture>
 </p>
 
@@ -100,126 +97,154 @@ analyze({
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-cases.ru-dark.svg">
-    <img alt="" src="assets/readme/divider-cases.ru-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/strip-cases-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/strip-cases-ru-light.svg">
+    <img src="assets/readme/strip-cases-ru-dark.svg" alt="ЖИВЫЕ ДЕЛА — Настоящие ответы движка на 20 случаях, где обычный GeoIP ошибается" width="840">
   </picture>
 </p>
 
-## Дела
+## Живые дела
+
+Каждая полоса и цифра ниже — реальный вывод `analyze()` на 20 встроенных делах лаборатории, прикрытых автоматическими тестами (`npm test`, `38/38` зелёных):
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/cases.ru-dark.svg">
-    <img alt="Восемь штампов: Українська 62%, спросит (украинец в Варшаве); Русский 86% (россиянин через US VPN); 繁體中文 92% (Тайбэй); فارسی 92% (Тегеран через Hetzner); Українська 89% (Starlink у фронта); Português pt-BR 73%, спросит (бразилец в Лиссабоне); Русский 92% (Москва за Aeza); Deutsch 99% (iCloud Private Relay)." src="assets/readme/cases.ru-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/impact-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/impact-ru-light.svg">
+    <img src="assets/readme/impact-ru-dark.svg" alt="Реальная проверка на 20 делах лаборатории: экспаты и диаспоры 6/6 точно; посетители через VPN 5/5 без промахов; Starlink и роуминг-SIM 94-99% точности страны; вес 58 КБ gzip без зависимостей и около 12 мс на визит." width="840">
   </picture>
 </p>
 
-Каждый штамп это настоящий вывод движка на деле, которое можно открыть в [лаборатории](https://annenkovlabs.github.io/sherlang/), а `npm test` следит, чтобы цифры не поплыли.
+| Гость | Обычный GeoIP | Sherlang |
+| :--- | :--- | :--- |
+| **Украинец в Варшаве** (браузер `pl-PL`, клавиши `pl + uk`, Orange Polska) | Навяжет польский | Спросит **Українська 62%** / Polski 31% *(откуда UA 86%, в PL 100%)* |
+| **Россиянин через VPN США** (датацентр M247, часы Нью-Йорка, `ru`) | Навяжет английский | **Русский 86%**, переключит сам |
+| **Украинец через тот же VPN** (те же часы, клавиши `ru + uk`) | Навяжет английский | **Українська 83%**, переключит сам *(откуда UA 90%)* |
+| **Starlink у фронта** (шлюз в Польше, часы Киева) | Навяжет польский | **Українська 89%**, понимает, что человек в Украине *(94%)* |
+| **Москва за Aeza** (голландский датацентр российского хостера) | Навяжет нидерландский | **Русский 92%**, видит реальную Россию *(100%)* |
+| **Тегеран за Hetzner NL** (датацентр в Нидерландах, персидский браузер) | Навяжет нидерландский | **فارسی 92%**, переключит сам |
+| **Бразилец в Лиссабоне** (браузер `pt-BR`, португальский домашний IP) | Навяжет pt-PT | Спросит **Português (BR) 73%** / pt-PT 18% |
+| **Тайбэй** (браузер `zh-TW`, раскладка чжуинь) | Просто «китайский» | **繁體中文 92%**, никогда не подсунет упрощённый |
 
 <details>
-<summary>Все 17 дел рядом с тем, что сделал бы обычный GeoIP</summary>
+<summary><strong>Все 20 дел лаборатории рядом с тем, что сделал бы обычный GeoIP</strong></summary>
 
-| Посетитель | Обычный GeoIP | Sherlang |
+| Гость | Обычный GeoIP | Sherlang |
 | :--- | :--- | :--- |
-| **Украинец в Варшаве**: браузер `pl-PL`, раскладки pl + uk, Orange Polska | польский | спрашивает **Українська 62%** / Polski 31%, откуда Украина 86% |
-| **Россиянин через US VPN**: датацентр M247, часы Нью-Йорка, раскладка ru | английский | **Русский 86%**, сам |
-| **Украинец через тот же VPN**: те же часы, раскладки ru + uk | английский | **Українська 83%**, сам, откуда Украина 90% |
-| **Украинец дома в Чикаго**: Comcast, английский браузер, ru + uk | английский | спрашивает English 49% / **Українська 45%**: английский браузер он выбрал сам |
-| **Русскоязычный киевлянин**: браузер ru, Kyivstar | украинский | спрашивает Українська 43% / Русский 41% |
-| **Москва за Aeza**: голландский датацентр российского хостера | нидерландский | **Русский 92%**, физически в России |
-| **Роуминг**: IP Kyivstar, часы Варшавы | украинский, случайно | **Українська 88%**, физически в Польше 99% |
-| **Starlink у фронта**: шлюз в Польше, часы Киева | польский | **Українська 89%**, в Украине 94% |
-| **Белорус в Вильнюсе**: всё на русском, литовский IP | литовский | **Русский 89%**, откуда Беларусь 61% |
-| **Алматы**: браузер ru, казахский ниже | казахский | спрашивает **Русский 73%** / Қазақша 24% |
-| **Тайбэй**: `zh-TW`, раскладка чжуинь | «китайский» | **繁體中文 92%**, никогда упрощённый |
-| **Шанхай через AWS US** | английский | **简体中文 98%** |
-| **Тегеран через Hetzner NL** | нидерландский | **فارسی 92%** |
-| **Бразилец в Лиссабоне** | Português (Portugal) | спрашивает **pt-BR 73%** / pt-PT 18% |
-| **Турок-немец в Берлине** | немецкий | спрашивает Deutsch 49% / Türkçe 47% |
-| **iCloud Private Relay** | бывает чужой город | **Deutsch 99%**: релей сохраняет регион, это не VPN |
-| **Googlebot** | что угодно | язык по умолчанию, без попапа и редиректа |
+| **Украинец в Варшаве** (`pl-PL`, `pl + uk`, Orange Polska) | Польский | Спрашивает **Українська 62%** / Polski 31% *(откуда UA 86%)* |
+| **Украинец дома в Чикаго** (Comcast, `en-US`, `ru + uk`) | Английский | Спрашивает **English 49%** / Українська 45% *(уважает выбор браузера)* |
+| **Белорус в Вильнюсе** (русский браузер и клавиши, литовский IP) | Литовский | **Русский 89%** *(откуда Беларусь 61%, в Литве 99%)* |
+| **Бразилец в Лиссабоне** (`pt-BR`, домашний IP Португалии) | pt-PT | Спрашивает **pt-BR 73%** / pt-PT 18% |
+| **Турок-немец в Берлине** (`de-DE, tr`, `de + tr`, Telekom) | Немецкий | Спрашивает **Deutsch 49%** / Türkçe 47% |
+| **Индиец в Дубае** (`en-IN, hi`, домашний IP ОАЭ) | Арабский | **English 100%** *(откуда Индия 98%, в ОАЭ 100%)* |
+| **Россиянин через VPN США** (датацентр M247, часы Нью-Йорка, `ru`) | Английский | **Русский 86%**, сам |
+| **Украинец через тот же VPN** (M247, часы Нью-Йорка, `ru + uk`) | Английский | **Українська 83%**, сам *(откуда UA 90%)* |
+| **Москва за Aeza** (голландский сервер российского хостера) | Нидерландский | **Русский 92%**, физически в России 100% |
+| **Шанхай через AWS US** (датацентр США, часы Шанхая) | Английский | **简体中文 98%**, сам |
+| **Тегеран за Hetzner NL** (датацентр NL, персидские сигналы) | Нидерландский | **فارسی 92%**, сам |
+| **iCloud Private Relay** (Safari, Германия) | Бывает чужой город | **Deutsch 99%** — релей честно держит регион, это не VPN |
+| **Tor Browser** (все сигналы подменены на `en-US` / `UTC`) | Язык выходного узла | Не гадает — сразу открывает полный список языков |
+| **Русскоязычный киевлянин** (`ru-RU`, `ru + uk`, Kyivstar) | Украинский | Спрашивает **Українська 43%** / Русский 41% |
+| **Алматы** (`ru-RU, kk`, `ru + kk`, Казахтелеком) | Казахский | Спрашивает **Русский 73%** / Қазақша 24% |
+| **Русскоязычный рижанин** (`ru, lv`, `ru`, латвийский IP) | Латышский | **Русский 88%**, сам *(уважает явный выбор русского)* |
+| **Тайбэй** (`zh-TW`, раскладка чжуинь) | «Китайский» | **繁體中文 92%**, никогда упрощённый |
+| **Роуминговая SIM** (IP Kyivstar UA, часы Варшавы) | Украинский случайно | **Українська 88%**, видит, что физически человек в Польше 99% |
+| **Starlink у фронта** (шлюз в Польше, часы Киева) | Польский | **Українська 89%**, физически в Украине 94% |
+| **Googlebot** (датацентр AWS US, бот) | Что угодно | Тихо отдаёт язык по умолчанию — без окон и перенаправлений |
 
 </details>
 
 <br>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-think.ru-dark.svg">
-    <img alt="" src="assets/readme/divider-think.ru-light.svg" width="100%">
-  </picture>
-</p>
+## Попробуй вживую: Паспортная лаборатория
 
-## Как он думает
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/flow.ru-dark.svg">
-    <img alt="Пять шагов: улики (семь свидетелей), кто и где (2 000 подозреваемых), что он читает (человеческие правила), ваш сайт (ваши локали), вердикт (переключить или спросить)." src="assets/readme/flow.ru-light.svg" width="100%">
-  </picture>
-</p>
-
-IP и часы оцениваются вместе. IP датацентра с совпадающими часами всё равно остаётся VPN, потому что люди за VPN редко переводят часы. Роуминговая SIM показывает домашнюю страну, iCloud Private Relay сохраняет регион, спутник приземляется на наземной станции, а сервер Aeza в Амстердаме всё равно российский хостер.
-
-### Человеческие правила
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/asymmetry.ru-dark.svg">
-    <img alt="Почти все украинцы читают по-русски, почти никто из россиян не читает по-украински. Поэтому EN + ru значит Русский, EN + ru + uk значит Українська, pl + uk + en значит Українська." src="assets/readme/asymmetry.ru-light.svg" width="100%">
-  </picture>
-</p>
-
-- **Знание языков асимметрично.** Раскладки ru + uk значат украинский, одна ru значит русский. Та же логика работает для белорусов, казахов, прибалтов и молдаван.
-- **Английский первым обычно заводская настройка.** На неанглийских устройствах он весит меньше, а список из одного английского дома в Киеве или Варшаве даёт вопрос на родном языке, а не английскую страницу.
-- **Язык страны проживания читается, но редко родной.** Польский для украинцев в Варшаве, литовский для белорусов в Вильнюсе, немецкий для берлинских турок: со скидкой, но в вариантах остаётся.
-- **Заявленное важнее выведенного.** Английский браузер в Чикаго это выбор, поэтому в вопросе английский первым.
-- **Нет родного языка? Замену выбирает его собственный список.** Украинец в Варшаве на сайте без украинского получит польский из своего браузера, а не белорусский. Россиянин получит английский, а не украинский.
-- **Чувствительные пары никогда не навязываются.** Никакого автоматического русского украинцам, пока есть украинский, никакого упрощённого китайского Тайваню, никакого сербского Косово. Только самоназвания языков, никаких флагов.
-- **Боты** тихо получают язык по умолчанию. **Приватные браузеры** получают вопрос с полным списком.
-
-## Попап
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/popup-dark.svg">
-  <img align="right" width="300" alt="Попап по-украински: Оберіть мову, Українська, Polski, запомнить выбор, другие языки." src="assets/readme/popup-light.svg">
-</picture>
-
-Ниже 80% Sherlang не гадает. Он показывает два самых вероятных языка, написанные на самом вероятном из них, добавляет родной язык человека, если тот выпал из двойки, и запоминает клик в localStorage и cookie.
-
-Явный выбор или `?lang=` в адресе всегда главнее любой дедукции.
-
-Это маленькая карточка в Shadow DOM на 60+ языках: ваш CSS её не сломает, а она не сломает ваш. Хотите свой дизайн? В каждом результате уже лежат переведённые заголовок, подзаголовок и варианты.
-
-<br clear="right">
-
-## Лаборатория
+Открой интерактивную [Паспортную лабораторию](https://annenkovlabs.github.io/sherlang/): покрути любое из 20 готовых дел, попереключай раскладки и VPN в реальном времени или нажми **Use my device**, чтобы увидеть, что Sherlang прочитает о твоём собственном браузере (локально запускается командой `npm run demo`):
 
 <p align="center">
   <a href="https://annenkovlabs.github.io/sherlang/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/readme/lab-dark.svg">
-      <img alt="Лаборатория Sherlang: улики на левой странице паспорта, штамп вердикта на правой" src="assets/readme/lab-light.svg" width="100%">
+      <source media="(prefers-color-scheme: light)" srcset="assets/readme/lab-light.svg">
+      <img src="assets/readme/lab-dark.svg" alt="Интерактивная паспортная лаборатория Sherlang: улики посетителя на левой странице и живой штамп вердикта на правой" width="840">
     </picture>
   </a>
 </p>
-
-Двадцать готовых дел или свой путешественник: языки браузера, клавиши раскладок, часы, страна IP, сеть и тип подключения, браузер, приложения и набранные буквы. Кнопка **Use my device** покажет, что Sherlang думает о вас, а **Edit these clues** превратит это в дело, которое можно крутить дальше. Локально запускается через `npm run demo`.
 
 <br>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-ship.ru-dark.svg">
-    <img alt="" src="assets/readme/divider-ship.ru-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/strip-think-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/strip-think-ru-light.svg">
+    <img src="assets/readme/strip-think-ru-dark.svg" alt="КАК ОН ДУМАЕТ — Пять человеческих правил вместо тупой таблицы IP к языку" width="840">
+  </picture>
+</p>
+
+## Как он думает
+
+Для каждого посетителя движок взвешивает пары **(откуда человек родом × где он находится сейчас)**, опираясь на реальные размеры диаспор, тип сети и пять человеческих правил, которые не ложатся ни в одну IP-таблицу:
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/rules-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/rules-ru-light.svg">
+    <img src="assets/readme/rules-ru-dark.svg" alt="Пять правил: что ломает обычный GeoIP и как это читает Sherlang — асимметрия языков, диаспоры вместо границ, заводской английский, VPN/релеи/Starlink и чувствительные языковые пары." width="840">
+  </picture>
+</p>
+
+IP и часы всегда оцениваются в связке. Датацентр с подкрученными под него часами всё равно остаётся VPN; роуминговая SIM указывает на дом, а часы — на страну поездки; iCloud Private Relay честно сохраняет регион; а сервер российского хостера Aeza в Амстердаме считывается именно тем, чем он является.
+
+<br>
+
+## Умная карточка выбора
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/popup-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/popup-light.svg">
+  <img align="right" width="320" src="assets/readme/popup-dark.svg" alt="Карточка выбора языка Sherlang в Shadow DOM на украинском: Оберіть мову, Українська, Polski, запомнить выбор, другие языки.">
+</picture>
+
+Когда уверенность **80% и выше**, Sherlang переключает язык сразу и не мешает человеку читать сайт.
+
+Ниже **80%** он не играет в угадайку: показывает компактную карточку с двумя главными вариантами **на самом вероятном языке гостя**, подтягивает его родной язык, если тот выпал из двойки, и запоминает клик в `localStorage` и cookie.
+
+Явный выбор человека — или `?lang=` в адресной строке — всегда сильнее любых выводов движка.
+
+Готовая карточка живёт в **Shadow DOM** и переведена на **67 языков** (сама подстраивается под светлую и тёмную тему), поэтому стили сайта её не сломают, а она не заденет вёрстку сайта. Нужен полностью свой дизайн? В каждом ответе `analyze()` уже лежат переведённые `title`, `subtitle` и `options` внутри `result.prompt`.
+
+<br clear="right">
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/strip-ship-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/strip-ship-ru-light.svg">
+    <img src="assets/readme/strip-ship-ru-dark.svg" alt="ВСЁ ДЛЯ ПРОДА — Браузер, React, Next.js, Cloudflare Workers, Express и один тег script" width="840">
+  </picture>
+</p>
+
+## Всё остальное, что нужно в проде (да, оно уже внутри)
+
+Никакого зоопарка плагинов и платных GeoIP-ключей — один пакет без единой зависимости от браузера до пограничного сервера:
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/builtin-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/builtin-ru-light.svg">
+    <img src="assets/readme/builtin-ru-dark.svg" alt="Архитектура встроенных возможностей вокруг ядра analyze(): Стек и сервер (React, Next.js, Cloudflare, Express, Один script, SSR-чистый), Сигналы и сеть (25 IP-зеркал, 7 CDN-шапок, Раскладки, Набор букв, Кворум, Авто-отсев), Умная карточка (Shadow DOM, 67 языков, Свет и тьма, ?lang= выше, Запоминает, Без флагов), Надёжность (Боты тихо, Tor и RFP, 0 пакетов, TypeScript, 38 тестов, MIT)." width="840">
   </picture>
 </p>
 
 ## Быстрый старт
 
+Установка напрямую с GitHub:
+
 ```bash
 npm i github:AnnenkovLabs/sherlang
 ```
+
+Пять строк в браузере:
 
 ```js
 import { analyze, collectBrowserSignals, readLayoutMap, lookupIP, showPrompt } from 'sherlang';
@@ -235,23 +260,38 @@ if (r.ask) showPrompt(r, { onChoose: (tag) => setLanguage(tag) });
 else setLanguage(r.language);
 ```
 
-Без бандлера:
+Без сборщика — одним тегом:
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/AnnenkovLabs/sherlang@main/dist/sherlang.iife.js"></script>
-<script>const r = Sherlang.analyze({ languages: navigator.languages, timezone: Intl.DateTimeFormat().resolvedOptions().timeZone });</script>
+<script>
+  const r = Sherlang.analyze({
+    languages: navigator.languages,
+    timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+  });
+</script>
 ```
 
-React, Next.js middleware, Cloudflare Workers и Express лежат в [`examples/`](examples), типы в [`types/`](types).
+Готовые примеры для **React**, **Next.js**, **Cloudflare Workers** и **Express** лежат в [`examples/`](examples), а полные типы TypeScript — в [`types/`](types).
 
 <details>
 <summary>Что возвращает <code>analyze()</code></summary>
 
 ```js
 {
-  language: 'uk', confidence: 0.62, ask: true,
-  options: [{ tag: 'uk', label: 'Українська', p: 0.62 }, { tag: 'pl', label: 'Polski', p: 0.31 }],
-  prompt: { lang: 'uk', title: 'Оберіть мову', subtitle: 'Виберіть ту, якою вам зручніше', options: [/* … */] },
+  language: 'uk',
+  confidence: 0.62,
+  ask: true,
+  options: [
+    { tag: 'uk', label: 'Українська', p: 0.62 },
+    { tag: 'pl', label: 'Polski', p: 0.31 },
+  ],
+  prompt: {
+    lang: 'uk',
+    title: 'Оберіть мову',
+    subtitle: 'Виберіть ту, якою вам зручніше',
+    options: [/* … */],
+  },
   origin: [{ country: 'UA', p: 0.86 }, { country: 'PL', p: 0.14 }],
   location: [{ country: 'PL', p: 1 }],
   network: { type: 'residential', anonymized: 0.001, asn: 5617, reasons: [/* … */] },
@@ -261,37 +301,45 @@ React, Next.js middleware, Cloudflare Workers и Express лежат в [`example
 
 </details>
 
-## Всё остальное, что вы ждёте (да, оно есть)
+### Скиллы для ИИ-агентов
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/everything.ru-dark.svg">
-    <img alt="React-биндинги, Next.js middleware, Cloudflare Workers, Express и Node, 7 CDN-заголовков, типы TypeScript, один script-тег, ядро без DOM, попап на 60+ языках, запоминает выбор, ?lang= в адресе, спокоен с ботами, Tor и RFP, circuit breaker, кеш на сессию, MIT и 0 зависимостей." src="assets/readme/everything.ru-light.svg" width="100%">
-  </picture>
-</p>
+Два готовых [скилла](https://agentskills.io) лежат прямо в [`skills/`](skills):
 
-## Когда сеть врёт
+```bash
+npx skills add AnnenkovLabs/sherlang
+```
 
-- **Нет IP, не беда.** Решают языки, раскладки и часы; работает и с одним видимым языком (Safari, Brave), офлайн, в SSR и внутри iframe.
-- **25 зеркал, один ответ.** Опрашиваются параллельно с таймаутом 2,5 с, сводятся кворумом, сломанные отправляются отдыхать circuit breaker'ом, ответ кешируется на сессию.
-- **Ваш CDN знает лучше.** Заголовки Cloudflare, Vercel, CloudFront, Netlify, App Engine, Akamai и Fastly читаются на сервере, без третьих сторон.
-- **Раскладки дальше layout map.** Браузер отдаёт только первую латинскую раскладку, поэтому Sherlang ещё и считает характерные буквы, пока человек печатает. Никогда сам текст, никогда поля паролей и карт.
-
-## Приватность
-
-IP-адрес это персональные данные по GDPR: используйте свой эндпоинт или заголовки CDN вместо сторонних зеркал и упомяните это в политике конфиденциальности. Никаких утечек WebRTC и фингерпринтинга, хранится только явный выбор посетителя.
-
-## Документация
-
-| Документ | Что внутри |
-| :--- | :--- |
-| **[CHANGELOG.md](CHANGELOG.md)** | Что менялось от релиза к релизу |
-| **[CONTRIBUTING.md](CONTRIBUTING.md)** | Где живут данные о мире и как добавить правило вместе с тестом |
-| **[examples/](examples)** | React, Next.js middleware, Cloudflare Worker, Express, чистый HTML |
-| **[types/](types)** | Типы TypeScript для ядра, React и сервера |
-| **[demo/](demo)** | Лаборатория, та же, что крутится на GitHub Pages |
-| **[scripts/readme-art.py](scripts/readme-art.py)** | Перерисовывает все иллюстрации этой страницы, тёмные и светлые, на двух языках |
+- **[`sherlang-integrate`](skills/sherlang-integrate/SKILL.md)** — аккуратно встраивает Sherlang в чистый HTML, React, Next.js, Vue, Svelte, Astro, Express или Cloudflare Workers и подгоняет окно выбора языка под дизайн вашего сайта.
+- **[`sherlang-translate`](skills/sherlang-translate/SKILL.md)** — переводит сайты и интерфейсы на живой человеческий язык без канцелярита и с сохранением живых отраслевых терминов + включает скрипт проверки локалей.
 
 <br>
 
-<p align="center"><sub>MIT © 2026 <a href="https://annenkov.me">Олександр Анненков</a> · сделано в Харькове · <a href="README.md">English version</a></sub></p>
+## Когда сеть врёт и приватность
+
+- **Работает даже без IP.** Языки браузера, раскладки и часы решают сами — офлайн, внутри iframe, при серверном рендере и в строгих браузерах с одним видимым языком (Safari, Brave).
+- **25 IP-зеркал, один быстрый ответ.** Опрашиваются параллельно с таймаутом 2,5 с, сводятся кворумом, сломанные временно отключаются сами, а результат кешируется на всю сессию.
+- **Никаких сторонних запросов на сервере.** Читает родные гео-заголовки Cloudflare, Vercel, CloudFront, Netlify, App Engine, Akamai и Fastly прямо из входящего запроса.
+- **Приватность и GDPR.** В проде лучше использовать заголовки своего CDN или свой сервер вместо публичных зеркал (и упомянуть IP в политике конфиденциальности). Никаких утечек WebRTC и скрытых отпечатков браузера: детектор набора считает только характерные буквы алфавитов, никогда не читает текст и не прикасается к полям паролей и банковских карт.
+
+<br>
+
+## Документация и ссылки
+
+| Документ | Что внутри |
+| :--- | :--- |
+| **[Живая лаборатория](https://annenkovlabs.github.io/sherlang/)** | Интерактивная песочница со всеми 20 делами + режим **Use my device** |
+| **[skills/](skills)** | Скиллы для ИИ-агентов: интеграция Sherlang и живой перевод сайтов |
+| **[examples/](examples)** | Примеры для React, Next.js, Cloudflare Workers, Express и чистого HTML |
+| **[types/](types)** | Типы TypeScript для ядра, React и серверной части |
+| **[CHANGELOG.md](CHANGELOG.md)** | История изменений от релиза к релизу |
+| **[CONTRIBUTING.md](CONTRIBUTING.md)** | Где лежат данные о мире и как добавить новое правило с тестом |
+| **[scripts/readme-art.py](scripts/readme-art.py)** | Перерисовывает все тёмные и светлые схемы на двух языках |
+| **[README.md](README.md)** | Английская версия |
+
+---
+
+<div align="center">
+
+Сделал **[Олександр Анненков](https://annenkov.me)** · Сделано в Харькове · Лицензия **[MIT](LICENSE)**
+
+</div>

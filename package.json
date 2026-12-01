@@ -16,7 +16,7 @@
     "./iife": "./dist/sherlang.iife.js",
     "./package.json": "./package.json"
   },
-  "files": ["src", "types", "dist", "README.md", "LICENSE"],
+  "files": ["src", "types", "dist", "skills", "README.md", "LICENSE"],
   "sideEffects": false,
   "scripts": {
     "test": "node --test test/*.test.js",
